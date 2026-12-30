@@ -11,7 +11,6 @@ Generate free strong, random passwords online - length 6-64, symbols, numbers an
 
 ## What this site does
 
-Password generator (length 6-64, toggles, presets, strength meter), English only, Rehman Flutter contact card. Note: AdSense-preparation edit exists in artifact only, not pushed live - no AdSense added in this OG update.
 
 ## How to run this project
 

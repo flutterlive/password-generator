@@ -43,70 +43,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <meta name="googlebot" content="index, follow" />
 <meta name="bingbot" content="index, follow" />
-<!--
-  ============================================================================
-  GOOGLE ADSENSE — READY-TO-ACTIVATE PLACEHOLDERS  •  NO REAL ID IS SET YET
-  ============================================================================
-  ENGLISH:
-  This site is prepared for Google AdSense, but NO publisher ID has been
-  added yet and NO ad code is active. Do NOT invent, guess or use a fake
-  ca-pub- ID — a fake ID will break verification and can get an account
-  rejected. Only use the real ID from YOUR OWN approved AdSense account.
 
-  When Google AdSense gives you your real publisher ID (it starts with
-  "ca-pub-" followed by your own long number), do these 3 things:
-    1) Add the meta tag described at the end of this comment, using
-       the name google-adsense-account, and replace
-       ca-pub-XXXXXXXXXXXXXXXX with your real ID.
-    2) Add the AdSense loader element described at the end of this
-       comment and replace the SAME placeholder with the SAME real ID.
-    3) At the domain root (next to index.html on GitHub / Vercel, NOT inside
-       assets/) add a plain-text file named  ads.txt  containing ONE line:
-         google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-       — replace pub-XXXXXXXXXXXXXXXX with the numbers from your real ID
-         (without the "ca-" part).
-
-  URDU:
-  Ye site Google AdSense ke liye tayyar hai, lekin abhi koi asal publisher
-  ID nahi laga aur koi ad code active nahi hai. Khud se koi jhoota ya
-  andazay wala ca-pub- ID bilkul na lagayen — jhooti ID se verification
-  fail ho jayegi aur account reject ho sakta hai. Sirf apne approved
-  AdSense account ki asal ID istemal karen.
-
-  Jab AdSense aapko asal publisher ID de (jo "ca-pub-" se shuru hoti hai
-  aur uske baad aapka apna lamba number hota hai), to ye 3 kaam karen:
-    1) Is comment ke akhir me batayi gayi meta tag wali line add karen
-       aur ca-pub-XXXXXXXXXXXXXXXX ki jagah apni asal ID likhen.
-    2) Is comment ke akhir me bataye gaye AdSense loader ko add karen
-       aur wahan bhi wohi asal ID likhen.
-    3) Domain ki root me (index.html ke sath, assets/ ke andar nahi) ek
-       saada text file  ads.txt  banayen jisme sirf ek line ho:
-         google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-       — pub-XXXXXXXXXXXXXXXX ki jagah apni asal ID ke number likhen
-         ("ca-" wala hissa nahi likhna).
-
-  ROBOTS / SITEMAP BASICS (for the live GitHub / Vercel push):
-  This page is a single index.html. On the live domain, keep these two
-  plain-text files at the domain ROOT alongside index.html:
-    • robots.txt —
-        User-agent: *
-        Allow: /
-        Sitemap: https://password-generator-free.vercel.app/sitemap.xml
-    • sitemap.xml — a simple XML sitemap listing this homepage URL:
-        https://password-generator-free.vercel.app/
-  In this artifact those root files can only be added during the live
-  push, so they are documented here instead of being faked inside the page.
-
-  --- COPY-PASTE PLACEHOLDERS (keep commented until you have a real ID) ---
-  Meta tag placeholder:
-    name: google-adsense-account  •  content: ca-pub-XXXXXXXXXXXXXXXX
-  AdSense loader placeholder (add it as a normal script element in the
-  head only after you have a real ID — it is described here in words on
-  purpose, not pasted as code, so nothing loads yet):
-    Source: pagead2.googlesyndication.com/pagead/js/adsbygoogle.js
-    Query:  client=ca-pub-XXXXXXXXXXXXXXXX  (replace with your real ID)
-  ============================================================================
--->
 <link rel="alternate" hreflang="en" href="https://password-generator-free.vercel.app/" />
 <link rel="alternate" hreflang="x-default" href="https://password-generator-free.vercel.app/" />
 <meta name="image" content="https://password-generator-free.vercel.app/assets/og-image.jpg" />
@@ -121,9 +58,7 @@
 {"@context":"https://schema.org","@type":"WebApplication","@id":"https://password-generator-free.vercel.app/#app","url":"https://password-generator-free.vercel.app/","mainEntityOfPage":"https://password-generator-free.vercel.app/","image":"https://password-generator-free.vercel.app/assets/og-image.jpg","name":"Password Generator","alternateName":["Strong Password Generator","Random Password Generator","Secure Password Generator Online"],"description":"Free online password generator to create strong, random and secure passwords with custom length, uppercase, lowercase, numbers and symbols, plus strength meter and crack-time estimate.","applicationCategory":"UtilitiesApplication","applicationSubCategory":"Security","operatingSystem":"Any","browserRequirements":"Requires JavaScript and a modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"},"featureList":["Random password generation up to 64 characters","Uppercase, lowercase, numbers and symbols","Password strength meter and entropy in bits","Estimated crack time calculator","Easy-to-read and no-repeat options","Strong, Ultra Secure, Easy to Type and PIN presets","Copy to clipboard and session history","100% client-side — no server, no storage"],"author":{"@type":"Person","name":"Rehman Flutter","url":"https://rehmanflutter.vercel.app/","sameAs":["https://www.instagram.com/rehmanflutter","https://www.linkedin.com/in/rehmanflutter/"]},"publisher":{"@type":"Person","name":"Rehman Flutter"},"inLanguage":"en","keywords":"password generator, strong password generator, random password generator, secure password generator, free password generator online"}
 </script>
 <!-- Structured Data: FAQ (12 questions — matches visible FAQ section) -->
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntityOfPage":"https://password-generator-free.vercel.app/#faq","mainEntity":[{"@type":"Question","name":"Are these passwords really random?","acceptedAnswer":{"@type":"Answer","text":"Yes. Characters are picked with your browser's cryptographic random number generator (crypto.getRandomValues) — the same source operating systems use for security keys — not with Math.random."}},{"@type":"Question","name":"Is my password sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Generation happens entirely on this page, in your browser. Nothing is uploaded, and the recent-passwords list lives only in this tab's memory."}},{"@type":"Question","name":"How long should my password be?","acceptedAnswer":{"@type":"Answer","text":"At least 16 characters for everyday accounts, and 20+ for email, banking and anything tied to money or identity. Length is the single biggest factor in crack time."}},{"@type":"Question","name":"How is crack time calculated?","acceptedAnswer":{"@type":"Answer","text":"From the password's entropy: pool size raised to the length gives the total combinations, divided by 10 billion guesses per second — a fast offline attack. Real online attacks are far slower because sites rate-limit logins."}},{"@type":"Question","name":"What makes a password strong?","acceptedAnswer":{"@type":"Answer","text":"Three things: length (16+ characters), true randomness (no words or patterns), and a mix of uppercase, lowercase, numbers and symbols. Uniqueness matters too — one password per account, stored in a password manager."}},{"@type":"Question","name":"Should I include symbols in my password?","acceptedAnswer":{"@type":"Answer","text":"Yes, whenever the site allows them. Symbols grow the character pool from 62 to around 90+, which multiplies the total combinations and pushes crack time from years to centuries at the same length."}},{"@type":"Question","name":"Can I generate a PIN or easy-to-type password?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pick the PIN preset for a 6-digit numeric code, or Easy to Type for a 14-character password without confusing characters like 0/O and 1/l/I — handy for Wi-Fi or shared devices."}},{"@type":"Question","name":"Is this password generator free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes — completely free, with no sign-up, no download and no limit. Generate as many strong passwords as you need, on phone or desktop."}},{"@type":"Question","name":"What is the best password generator?","acceptedAnswer":{"@type":"Answer","text":"The safest one uses cryptographic randomness, lets you control length and character types, shows strength and entropy, and never sends your password to a server. This tool does all four — everything runs locally in your browser."}},{"@type":"Question","name":"Should I change my passwords regularly?","acceptedAnswer":{"@type":"Answer","text":"Change a password immediately if a site reports a breach or you suspect reuse. Otherwise, a long, unique, random password with two-factor authentication enabled does not need frequent rotation."}},{"@type":"Question","name":"How do I remember strong passwords?","acceptedAnswer":{"@type":"Answer","text":"You don't need to — use a reputable password manager to store each unique password, and protect the manager itself with a long master password and 2FA."}},{"@type":"Question","name":"Does this site use advertising and cookies?","acceptedAnswer":{"@type":"Answer","text":"This site is prepared to show Google AdSense ads. If ads are active, Google and its partners may use cookies to serve and personalise ads based on your visits to this and other sites. The passwords you generate are never affected — they are created only in your browser and are never sent anywhere. See the Privacy Policy on this page for what those cookies do and how to opt out or block them."}}]}
-</script>
+
 <!-- Structured Data: HowTo -->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HowTo","url":"https://password-generator-free.vercel.app/#how-it-works","image":"https://password-generator-free.vercel.app/assets/og-image.jpg","name":"How to generate a strong password","description":"Create a strong random password in three steps using this free online generator.","step":[{"@type":"HowToStep","position":1,"name":"Set the length","text":"Slide between 6 and 64 characters. 16 or more is a good default for important accounts.","url":"https://password-generator-free.vercel.app/#generator"},{"@type":"HowToStep","position":2,"name":"Pick the characters","text":"Mix uppercase, lowercase, numbers and symbols — or use a preset like Ultra Secure.","url":"https://password-generator-free.vercel.app/#generator"},{"@type":"HowToStep","position":3,"name":"Copy and use it","text":"Hit Generate, copy the password, and save it in a password manager — never reuse it elsewhere.","url":"https://password-generator-free.vercel.app/#generator"}]}
@@ -467,7 +402,6 @@
   .example code{display:block;font-family:"JetBrains Mono",monospace;font-size:14px;background:var(--surface-2);border:1px solid var(--line);padding:10px 12px;border-radius:10px;word-break:break-all;margin-bottom:10px}
   .example p{margin:0;color:var(--muted);font-size:14px;font-weight:500}
   .keywords-line{font-size:13px;line-height:1.7;color:var(--muted);font-weight:600;text-align:center;max-width:760px;margin:18px auto 0}
-  /* AdSense slot placeholders — empty until AdSense approval */
   .ad-slot{margin-top:44px;border:1.5px dashed var(--line-strong);border-radius:14px;background:var(--surface-2);color:var(--muted);text-align:center;padding:22px 18px}
   .ad-slot .ad-label{display:block;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
   .ad-slot p{margin:0;font-size:13.5px;font-weight:600;line-height:1.55}
@@ -608,10 +542,8 @@
       </div>
     </div>
 
-    <!-- AdSense slot placeholder 1 of 3 — after the generator. Empty until AdSense approval; paste the real ad unit code here only after approval. -->
+    
     <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder">
-      <span class="ad-label">Advertisement — AdSense slot (activates after approval)</span>
-      <p>No ad is loaded here yet. This space is reserved for a Google AdSense ad unit after the site is approved.</p>
     </div>
 
     <section class="block" aria-label="Recent passwords">
@@ -675,10 +607,8 @@
       </div>
     </section>
 
-    <!-- AdSense slot placeholder 2 of 3 — before the FAQ. Empty until AdSense approval; paste the real ad unit code here only after approval. -->
+    
     <div class="ad-slot" role="complementary" aria-label="Advertisement placeholder">
-      <span class="ad-label">Advertisement — AdSense slot (activates after approval)</span>
-      <p>No ad is loaded here yet. This space is reserved for a Google AdSense ad unit after the site is approved.</p>
     </div>
 
     <section class="block" id="faq" aria-label="Frequently asked questions">
@@ -730,7 +660,6 @@
       </details>
       <details class="faq">
         <summary>Does this site use advertising and cookies?</summary>
-        <p>This site is prepared to show Google AdSense ads. If ads are active, Google and its partners may use cookies to serve and personalise ads based on your visits to this and other sites. The passwords you generate are never affected — they are created only in your browser and are never sent anywhere. See the <a href="#privacy" style="color:var(--grad-2);font-weight:700">Privacy Policy</a> below for what those cookies do and how to opt out or block them.</p>
       </details>
     </section>
 
@@ -761,8 +690,6 @@
         <p>Passwords are generated entirely in your browser, on your own device. <strong>Nothing you generate is sent to, uploaded to, or stored on any server</strong> — this site has no account system, no database and no sign-up. The on-page history list is kept only in this tab's memory for your convenience and is erased when you close the page.</p>
         <h3>Information this site collects</h3>
         <p>This page itself does not ask for, collect or store your name, email address or any personal information, and it does not use its own tracking cookies. If that ever changes, this policy will be updated first and the date above will change.</p>
-        <h3>Advertising and Google AdSense cookies</h3>
-        <p>This site is prepared to display advertising through <strong>Google AdSense</strong>. When ads are active on this site:</p>
         <ul>
           <li>Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website and other websites.</li>
           <li>Google's use of advertising cookies enables Google and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.</li>
@@ -782,10 +709,8 @@
       </div>
     </section>
 
-    <!-- AdSense slot placeholder 3 of 3 — before the contact / footer area. Empty until AdSense approval; paste the real ad unit code here only after approval. -->
+    
     <div class="ad-slot in-footer" role="complementary" aria-label="Advertisement placeholder">
-      <span class="ad-label">Advertisement — AdSense slot (activates after approval)</span>
-      <p>No ad is loaded here yet. This space is reserved for a Google AdSense ad unit after the site is approved.</p>
     </div>
 
     <section class="block" id="contact" aria-label="Contact the owner">
